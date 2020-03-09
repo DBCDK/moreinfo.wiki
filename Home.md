@@ -25,217 +25,24 @@ The moreInfoRequest takes one or more identifiers and retrieves cover images and
 
 The URLs returned by the service are temporary and will work for 24-48 hours.
 
-moreInfoRequest-parameters:
-
-Parameter:
-	
-
-Must be present:
-	
-
-Repeatable:
-	
-
-Sub element of:
-	
-
-Description:
-
-authentication
-	
-
-yes
-	
-
-no
-	
-
-moreInfoRequest
-	
-
-Parameters for identifying service requester
-
-authenticationUser
-	
-
-yes
-	
-
-no
-	
-
-authentication
-	
-
-Service requester's user name
-
-authenticationGroup
-	
-
-yes
-	
-
-no
-	
-
-authentication
-	
-
-Identifier of the service requester (most often a library number)
-
-authenticationPassword
-	
-
-yes
-	
-
-no
-	
-
-authentication
-	
-
-Service requester's password
-
-identifier
-	
-
-yes
-	
-
-yes
-	
-
-moreInfoRequest
-	
-
-Identifier of the record to retrieve additional information for
-
-faust
-	
-
-if other identifier is not present
-	
-
-no
-	
-
-identifier
-	
-
-Identifier of bibliographic record for which cover image etc. is looked up
-
-isbn
-	
-
-if other identifier is not present
-	
-
-no
-	
-
-identifier
-	
-
-Identifier of a book for which cover image etc. is looked up.
-
-pid
-	
-
-...
-	
-
-no
-	
-
-identifier
-	
-
-Identifier of an Open Search-pbject
-
-pidList
-	
-
-...
-	
-
-no
-	
-
-identifier
-	
-
-List of Open Search-pids, separated by |
-
-localIdentifier
-	
-
-if other identifier is not present
-	
-
-no
-	
-
-identifier
-	
-
-Local identifier of material for which cover image etc. is looked up
-
-libraryCode
-	
-
-if localIdentifier is present
-	
-
-no
-	
-
-identifier
-	
-
-Identifier of the agency which owns the bibliographic record identified with localIdentifier
-
-outputType
-	
-
-no
-	
-
-no
-	
-
-moreInfoRequest
-	
-
-Set format of web service output. Possible values: xml, json, php. Default output format for SOAP and URL-requests is SOAP. Default output format for XML-requests is XML.
-
-callBack
-	
-
-no
-	
-
-no
-	
-
-moreInfoRequest
-	
-
-JSON-callback. Only if used if outputType is set to json.
-
-trackingId
-	
-
-no
-	
-
-no
-	
-
-moreInfoRequest
-	
-
-Identifier for tracking a request.
+_**moreInfoRequest-parameters**_
+
+| Parameter           | Required | Repeatable | Sub element of | Description |
+|---------------------|----------|------------|----------------|-------------|
+| authentication|yes|no|moreInfoRequest|Parameters for identifying service requester|
+| authenticationUser|yes|no|authentication|Service requester's user name|
+| authenticationGroup|yes|no|authentication|Identifier of the service requester (most often a library number)|
+| authenticationPassword|yes|no|authentication|Service requester's password|
+| identifier|yes|yes|moreInfoRequest|Identifier of the record to retrieve additional information for
+| faust|if other identifier is not present|no|identifier|Identifier of bibliographic record for which cover image etc. is looked up|
+| isbn|if other identifier is not present|no|identifier|Identifier of a book for which cover image etc. is looked up.|
+| pid|...|no|identifier|Identifier of an Open Search-pbject|
+| pidList|...|no|identifier|List of Open Search-pids, separated by pipe|
+| localIdentifier|if other identifier is not present|no|identifier|Local identifier of material for which cover image etc. is looked up|
+| libraryCode|if localIdentifier is present|no|identifier|Identifier of the agency which owns the bibliographic record identified with localIdentifier|
+| outputType|no|no|moreInfoRequest|Set format of web service output. Possible values: xml, json, php. Default output format for SOAP and URL-requests is SOAP. Default output format for XML-requests is XML.|
+| callBack|no|no|moreInfoRequest|JSON-callback. Only if used if outputType is set to json.|
+| trackingId|no|no|moreInfoRequest|Identifier for tracking a request.|
 
 
 moreInfoResponse-parameters
