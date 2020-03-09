@@ -55,7 +55,6 @@ _**moreInfoResponse-parameters**_
 | identifierKnown|yes|no|identifierInformation|Boolean indicating whether the requested identifier is known in the database. It does not guarantee that any additional information is available for the identifier.|
 | identifier|yes|yes|identifierInformation|Identifier of the record to retrieve additional information for|
 | faust|if other identifier is not present|no|identifier|Identifier of bibliographic record for which cover image etc. is looked up|
-
 | isbn|if other identifier is not present|no|identifier|Identifier of a book for which cover image etc. is looked up.|
 | pid|...|no|identifier|Identifier of an Open Search-pbject|
 | pidList|...|no|identifier|List of Open Search-pids, separated by pipe|
