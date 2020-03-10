@@ -26,6 +26,13 @@ The moreInfoRequest takes one or more identifiers and retrieves cover images and
 
 The URLs returned by the service are temporary and will work for 24-48 hours.
 
+Note: Not more than 100 identifiers may be requested in a single call. If more are requested an error like 
+
+"Error in request validation.
+ Error: Element '{http://oss.dbc.dk/ns/moreinfo}identifier': This element is not expected. Expected is one of ( {http://oss.dbc.dk/ns/moreinfo}outputType, {http://oss.dbc.dk/ns/moreinfo}callback, {http://oss.dbc.dk/ns/moreinfo}trackingId )" 
+
+will be returned.
+
 _**moreInfoRequest-parameters**_
 
 | Parameter           | Required | Repeatable | Sub element of | Description |
